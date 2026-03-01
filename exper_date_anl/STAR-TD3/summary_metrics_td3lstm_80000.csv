@@ -1,0 +1,26 @@
+Metric,Value
+Episodes (all),100.0
+Episodes usable (SUCCESS/FAILED),100.0
+Success count,99.0
+Success Rate over usable (%),99.0
+Success Rate over all (%),99.0
+Mean Time (s),17.708
+Std Time (s),3.7030441531259113
+Mean Steps,177.08
+Std Steps,37.030441531259115
+Mean InitDist3D (m),9.76338889348587
+Std InitDist3D (m),0.7757088646979314
+Mean Stable FinalX,-0.19543631315231325
+Std Stable FinalX,0.16441756664412455
+Mean Stable FinalY,0.0214452862739563
+Std Stable FinalY,0.13835661328987842
+Mean Stable FinalZ,0.19634938422590495
+Std Stable FinalZ,0.1930282993986061
+Mean Stable HorizErr (m),0.24626716186040717
+Std Stable HorizErr (m),0.15551021334105708
+Mean TimePerMeter3D (s/m),1.8229392525505606
+Std TimePerMeter3D (s/m),0.4001117975172849
+Mean StepsPerMeter3D (steps/m),18.229392525505606
+Std StepsPerMeter3D (steps/m),4.001117975172848
+Mean Smoothness,0.009448756088968367
+Std Smoothness,0.004884522145768131

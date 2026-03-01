@@ -1,0 +1,1 @@
+{"Episode": 1, "Result": "CRASHED", "Steps": 0, "TimeSec": 0.0, "HorizErr_stable": 5.4549321920064875, "Smoothness": 0.0, "ErrorMsg": "mat1 and mat2 shapes cannot be multiplied (1x24 and 3x256)"}

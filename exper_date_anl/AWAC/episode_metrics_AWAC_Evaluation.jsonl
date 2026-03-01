@@ -1,0 +1,4 @@
+{"Episode": 1, "Result": "SUCCESS", "Steps": 194, "TimeSec": 19.400000000000002, "HorizErr_stable": 0.2147556690007337, "Smoothness": 0.010838475078344345, "ErrorMsg": ""}
+{"Episode": 2, "Result": "SUCCESS", "Steps": 174, "TimeSec": 17.400000000000002, "HorizErr_stable": 0.1628426794665566, "Smoothness": 0.02444598637521267, "ErrorMsg": ""}
+{"Episode": 3, "Result": "FAILED", "Steps": 169, "TimeSec": 16.900000000000002, "HorizErr_stable": NaN, "Smoothness": 0.00843523908406496, "ErrorMsg": ""}
+{"Episode": 4, "Result": "SUCCESS", "Steps": 211, "TimeSec": 21.1, "HorizErr_stable": 0.16831201864777517, "FinalHeightAbs": 0.3085785210132599, "Smoothness": 0.008948024362325668, "ErrorMsg": "", "CkptDir": "/home/herbertlin/桌面/work5algritm/checkpoints/AWAC/", "LoadStep": 80000, "Dt": 0.1, "MaxSteps": 600, "SettleSeconds": 3.0, "SuccessHerrThresh": 1.0, "SuccessHeightThresh": 0.6}
